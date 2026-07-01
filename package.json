@@ -1,0 +1,15 @@
+{
+  "name": "littlelearn",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["backend", "web"],
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "web": "cd web && npm run dev",
+    "mobile": "cd mobile && npm run start",
+    "dev": "concurrently \"npm run backend\" \"npm run web\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

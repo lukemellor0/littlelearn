@@ -1,0 +1,30 @@
+const letters = [
+  { id: "A", letter: "A", phonetic: "ay", sound: "Ah as in Apple", word: "Apple", emoji: "🍎", color: "#FF6B6B", funFact: "A is the first letter of the alphabet!" },
+  { id: "B", letter: "B", phonetic: "bee", sound: "Buh as in Ball", word: "Ball", emoji: "⚽", color: "#FF9F43", funFact: "B is for Ball — bounce it high!" },
+  { id: "C", letter: "C", phonetic: "see", sound: "Kuh as in Cat", word: "Cat", emoji: "🐱", color: "#FECA57", funFact: "Cats say meow — just like C!" },
+  { id: "D", letter: "D", phonetic: "dee", sound: "Duh as in Dog", word: "Dog", emoji: "🐶", color: "#48DBFB", funFact: "Dogs are our best friends!" },
+  { id: "E", letter: "E", phonetic: "ee", sound: "Eh as in Egg", word: "Egg", emoji: "🥚", color: "#FF6B81", funFact: "Eggs come in many colors!" },
+  { id: "F", letter: "F", phonetic: "ef", sound: "Fuh as in Fish", word: "Fish", emoji: "🐟", color: "#A29BFE", funFact: "Fish breathe underwater!" },
+  { id: "G", letter: "G", phonetic: "jee", sound: "Guh as in Grapes", word: "Grapes", emoji: "🍇", color: "#6C5CE7", funFact: "Grapes grow in big bunches!" },
+  { id: "H", letter: "H", phonetic: "aych", sound: "Huh as in Hat", word: "Hat", emoji: "🎩", color: "#00B894", funFact: "Hats come in all shapes and sizes!" },
+  { id: "I", letter: "I", phonetic: "eye", sound: "Ih as in Igloo", word: "Igloo", emoji: "🏠", color: "#00CEC9", funFact: "Igloos are made of ice and snow!" },
+  { id: "J", letter: "J", phonetic: "jay", sound: "Juh as in Jam", word: "Jam", emoji: "🍓", color: "#FD79A8", funFact: "Jam is sweet and yummy!" },
+  { id: "K", letter: "K", phonetic: "kay", sound: "Kuh as in Kite", word: "Kite", emoji: "🪁", color: "#E17055", funFact: "Kites fly high in the sky!" },
+  { id: "L", letter: "L", phonetic: "el", sound: "Luh as in Lion", word: "Lion", emoji: "🦁", color: "#FDCB6E", funFact: "Lions are called the King of the Jungle!" },
+  { id: "M", letter: "M", phonetic: "em", sound: "Muh as in Moon", word: "Moon", emoji: "🌙", color: "#74B9FF", funFact: "The moon glows at night!" },
+  { id: "N", letter: "N", phonetic: "en", sound: "Nuh as in Nest", word: "Nest", emoji: "🐦", color: "#55EFC4", funFact: "Birds build nests for their eggs!" },
+  { id: "O", letter: "O", phonetic: "oh", sound: "Oh as in Orange", word: "Orange", emoji: "🍊", color: "#FF7675", funFact: "Oranges are full of vitamin C!" },
+  { id: "P", letter: "P", phonetic: "pee", sound: "Puh as in Penguin", word: "Penguin", emoji: "🐧", color: "#636E72", funFact: "Penguins can't fly but they love to swim!" },
+  { id: "Q", letter: "Q", phonetic: "cue", sound: "Kwuh as in Queen", word: "Queen", emoji: "👑", color: "#FDCB6E", funFact: "Queens wear beautiful crowns!" },
+  { id: "R", letter: "R", phonetic: "ar", sound: "Ruh as in Rainbow", word: "Rainbow", emoji: "🌈", color: "#FF6B6B", funFact: "Rainbows have 7 colors!" },
+  { id: "S", letter: "S", phonetic: "es", sound: "Sss as in Star", word: "Star", emoji: "⭐", color: "#FFEAA7", funFact: "Stars shine bright in the sky!" },
+  { id: "T", letter: "T", phonetic: "tee", sound: "Tuh as in Tiger", word: "Tiger", emoji: "🐯", color: "#FF9F43", funFact: "Tigers have beautiful stripes!" },
+  { id: "U", letter: "U", phonetic: "you", sound: "Uh as in Umbrella", word: "Umbrella", emoji: "☂️", color: "#74B9FF", funFact: "Umbrellas keep us dry in the rain!" },
+  { id: "V", letter: "V", phonetic: "vee", sound: "Vuh as in Volcano", word: "Volcano", emoji: "🌋", color: "#D63031", funFact: "Volcanoes erupt with hot lava!" },
+  { id: "W", letter: "W", phonetic: "double-you", sound: "Wuh as in Whale", word: "Whale", emoji: "🐳", color: "#0984E3", funFact: "Whales are the biggest animals on Earth!" },
+  { id: "X", letter: "X", phonetic: "ex", sound: "Ks as in X-ray", word: "X-ray", emoji: "🩻", color: "#B2BEC3", funFact: "X-rays help doctors see your bones!" },
+  { id: "Y", letter: "Y", phonetic: "why", sound: "Yuh as in Yak", word: "Yak", emoji: "🦬", color: "#6C5CE7", funFact: "Yaks live high up in the mountains!" },
+  { id: "Z", letter: "Z", phonetic: "zee", sound: "Zuh as in Zebra", word: "Zebra", emoji: "🦓", color: "#2D3436", funFact: "Every zebra has a unique stripe pattern!" }
+];
+
+module.exports = letters;
